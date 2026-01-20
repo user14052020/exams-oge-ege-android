@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#DCEDEE</color>
+    <color name="colorPrimaryDark">#A2D0D8</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name="background">#DCEDEE</color>
+    <color name="start_background">#A2D0D8</color>
+    <color name="toolbar_background">#F4F6F6</color>
+    <color name="text_color_1">#8E8E93</color>
+    <color name="text_color_2">#49ABBD</color>
+    <color name="text_color_3">#8F8E94</color>
+
+    <color name="bg_correct">#49ABBD</color>
+    <color name="bg_incorrect">#FF3B30</color>
+    <color name="bg_neutral">#D8D8D8</color>
+
+</resources>

@@ -1,0 +1,38 @@
+<resources>
+    <string name="google_play_license">MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqD2g6xzIBkPtia4/E3gjpkGF8sOcWRtHJD2s4z1NT4TWUTy10qpwM1X6grqd1nMGQ+oXh1YimJNNhDf45obFkDZfYRYO62vMcc6Rzje2oPyTUtoKUr9ixxUAISFy+IS03G/CYTaLpT+65KktZerGW3QFsh/FphTkY+YR9Gww89wltHw8V0KVtKy7pG1iYP/7Swv4B/oUvDNhVVkdIY31ZSRyjcUaOBmX710i/A72UUvPG/I6SCW/6KsFQ9V4KGc2a43vdD37NcVxqNsk7jgR+8XxcZltwA7Ls105lxtN5LbkDVa6PhQzZqEhEpNOQtRhQOET1o1w9mT6m4RjjBlzjwIDAQAB</string>
+    <string name="product_id">ru.egeapp2020</string>
+    <string name="app_name">ЕГЭ 2021</string>
+    <string name="youtube_api">AIzaSyBuUjLRvf0oa7lIhPpXjMhDEp8yFk8Fq2I</string>
+    <string name="accessibility_rewind">Rewind</string>
+    <string name="accessibility_fast_forward">Fast forward</string>
+
+    <string name="title_start_1">100 БАЛЛОВ!!!</string>
+    <string name="title_start_2">Давай позанимаемся\nи сдадим экзамен\nна отлично</string>
+    <string name="title_start_3">Подготовься к экзамену\nна отлично</string>
+    <string name="title_menu">Меню</string>
+    <string name="title_options">Варианты</string>
+    <string name="title_statistics">Статистика</string>
+    <string name="title_task">Задание</string>
+    <string name="title_your_answer">Ваш ответ:</string>
+    <string name="title_correct_answer">Правильный ответ:</string>
+    <string name="title_incorrect">НЕВЕРНО</string>
+    <string name="title_correct">ВЕРНО</string>
+    <string name="title_no_answer">нет ответа</string>
+    <string name="title_get_subscribe">Полный доступ</string>
+    <string name="title_subscribe_1">Используйте приложение\nбез ограничений</string>
+    <string name="title_subscribe_2">Видеорешения всех заданий</string>
+    <string name="title_subscribe_3">Доступ ко всем\nответам</string>
+    <string name="title_subscribe_5">Разделы Избранное и\nОшибки без ограничений</string>
+    <string name="title_subscribe_4">Продление подписки происходит\nавтоматически не ?позже чем за 24\nчаса до окончания срока действия, ?в\nслучае если оно не было отменено\nзаранее. Средства будут списаны со\nсчета, привязанного к ?вашему\nаккаунту iTunes после\nподтверждения ?покупки.??\nУправление подписками и\nотключение? автоматического\nпродления осуществляется в ?\nнастройках аккаунта iTunes. Текущая\nактивная? подписка не может быть\nотменена. Любая? не использованная\nчасть бесплатного периода, если?\nимеется, будет аннулирована при\nоформлении.</string>
+    <string name="title_subscribe_6">140 текстовых решений\nзаданий второй части</string>
+    <string name="title_dialog_exit_task">Вы уверенны, что хотите завершить экзамен? Несохраненные данные будут утеряны.</string>
+    <string name="title_dialog_cancel">Отмена</string>
+    <string name="title_dialog_close">Завершить</string>
+    <string name="title_load_new">загружаем новые задания...</string>
+    <string name="title_firsttime">первый запуск...</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+</resources>

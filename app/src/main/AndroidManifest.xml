@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ru.egeapp2020.egeapp2020">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="com.android.vending.BILLING" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:hardwareAccelerated="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:screenOrientation="portrait"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+<!--        ДОБАВИТЬ В СТАРТ !!!!! android:noHistory="true"-->
+        <activity android:name=".activity.TestActivity"/>
+        <!-- <activity -->
+        <!-- android:name=".activity.fragment.FragmentDemoActivity" -->
+        <!-- android:screenOrientation="nosensor" -->
+        <!-- android:configChanges="orientation|screenSize|keyboardHidden"> -->
+        <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> -->
+
+
+<!--        android:noHistory="true"-->
+        <activity
+            android:name=".activity.StartActivity"
+            android:noHistory="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".activity.ExoActivity"
+            android:noHistory="true"
+            android:screenOrientation="portrait">
+
+            <!-- <intent-filter> -->
+            <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+            <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+            <!-- </intent-filter> -->
+        </activity>
+        <activity
+            android:name=".activity.MainActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.SectionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.StatisticsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.SubscribeActivity"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activity.TaskActivity"
+            android:screenOrientation="portrait" />
+
+        <meta-data
+            android:name="io.fabric.ApiKey"
+            android:value="45b889accb350b945e22e99605ba99c2a366abe8" />
+    </application>
+
+</manifest>
