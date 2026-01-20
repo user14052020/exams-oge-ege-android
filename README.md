@@ -36,11 +36,15 @@
 
 3. Синхронизируйте Gradle файлы.
 
-4. Настройте Firebase:
-   - Добавьте `google-services.json` в папку `app/`
+4. Настройте переменные окружения:
+   - Скопируйте `env.example` в `app/google-services.json` и заполните реальными значениями из Firebase Console.
+   - В `app/src/main/res/values/strings.xml` замените `YOUR_YOUTUBE_API_KEY` и `YOUR_GOOGLE_PLAY_LICENSE_KEY` на реальные ключи.
+
+5. Настройте Firebase:
+   - Добавьте `google-services.json` в папку `app/` (уже настроено через env.example)
    - Настройте проект в Firebase Console
 
-5. Настройте YouTube API ключ в `strings.xml`
+6. Настройте YouTube API ключ в `strings.xml` (уже настроено через переменные окружения)
 
 ## Запуск
 
